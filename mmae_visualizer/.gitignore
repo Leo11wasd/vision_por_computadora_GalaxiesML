@@ -1,0 +1,16 @@
+# Pixi
+.pixi/
+pixi.lock
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Datos, modelos y salidas pesadas
+*.hdf5
+*.h5
+*.npz
+*.csv
+mlruns/
+outputs/
